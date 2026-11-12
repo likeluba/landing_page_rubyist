@@ -1,126 +1,55 @@
-<div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
-  <div class="carousel-indicators">
-    <button
-      type="button"
-      data-bs-target="#myCarousel"
-      data-bs-slide-to="0"
-      class="active"
-      aria-current="true"
-      aria-label="Slide 1"
-    ></button>
-    <button
-      type="button"
-      data-bs-target="#myCarousel"
-      data-bs-slide-to="1"
-      aria-label="Slide 2"
-    ></button>
-    <button
-      type="button"
-      data-bs-target="#myCarousel"
-      data-bs-slide-to="2"
-      aria-label="Slide 3"
-    ></button>
+<section class="hero">
+  <div class="container-fluid px-0">
+    <div class="row g-0 align-items-stretch">
+
+      <div class="col-lg-6 hero-content">
+        <%= image_tag "shapes/hero_divider_9.svg",
+          class: "hero-divider",
+          alt: "" %>
+
+        <h1 class="fw-bold">
+          Навчаємо сьогодні — надихаємо на майбутнє
+        </h1>
+
+        <p class="lead my-4">
+          Інноваційні підходи до навчання, комфортне середовище та індивідуальний підхід допомагають кожній дитині розкрити свій потенціал.
+        </p>
+
+        <div class="d-flex gap-3">
+          <a href="#cta" class="btn btn-primary">
+            Записатися на три пробні дні
+          </a>
+
+          <a href="#school" class="btn btn-outline-primary">
+            Персональна екскурсія
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-6 hero-image-wrapper">
+        <%= image_tag "hero_photo.webp",
+          class: "hero-image",
+          alt: "Students at school" %>
+      </div>
+
+    </div>
+
+    <!-- Хвиля на рівні всієї секції Hero -->
+    <div class="hero-bottom-wave">
+      <%= image_tag "shapes/school_wave.svg", alt: "" %>
+    </div>
+
+    <!-- Рухомий рядок -->
+    <div class="hero-marquee">
+      <div class="hero-marquee-track">
+        <div class="hero-marquee-group"><span class="filled">Smart</span></div>
+        <div class="hero-marquee-group"><span class="outline">Kids</span></div>
+        <div class="hero-marquee-group"><span class="filled">School</span></div>
+        <div class="hero-marquee-group"><span class="outline">Smart</span></div>
+        <div class="hero-marquee-group"><span class="filled">Kids</span></div>
+        <div class="hero-marquee-group"><span class="outline">School</span></div>
+      </div>
+    </div>
+
   </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <svg
-        aria-hidden="true"
-        class="bd-placeholder-img"
-        height="100%"
-        preserveAspectRatio="xMidYMid slice"
-        width="100%"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <rect
-          width="100%"
-          height="100%"
-          fill="var(--bs-secondary-color)"
-        ></rect>
-      </svg>
-      <div class="container">
-        <div class="carousel-caption text-start">
-          <h1>Example headline.</h1>
-          <p class="opacity-75">
-            Some representative placeholder content for the first slide of
-            the carousel.
-          </p>
-          <p>
-            <a class="btn btn-lg btn-primary" href="#">Sign up today</a>
-          </p>
-        </div>
-      </div>
-    </div>
-    <div class="carousel-item">
-      <svg
-        aria-hidden="true"
-        class="bd-placeholder-img"
-        height="100%"
-        preserveAspectRatio="xMidYMid slice"
-        width="100%"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <rect
-          width="100%"
-          height="100%"
-          fill="var(--bs-secondary-color)"
-        ></rect>
-      </svg>
-      <div class="container">
-        <div class="carousel-caption">
-          <h1>Another example headline.</h1>
-          <p>
-            Some representative placeholder content for the second slide of
-            the carousel.
-          </p>
-          <p><a class="btn btn-lg btn-primary" href="#">Learn more</a></p>
-        </div>
-      </div>
-    </div>
-    <div class="carousel-item">
-      <svg
-        aria-hidden="true"
-        class="bd-placeholder-img"
-        height="100%"
-        preserveAspectRatio="xMidYMid slice"
-        width="100%"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <rect
-          width="100%"
-          height="100%"
-          fill="var(--bs-secondary-color)"
-        ></rect>
-      </svg>
-      <div class="container">
-        <div class="carousel-caption text-end">
-          <h1>One more for good measure.</h1>
-          <p>
-            Some representative placeholder content for the third slide of
-            this carousel.
-          </p>
-          <p>
-            <a class="btn btn-lg btn-primary" href="#">Browse gallery</a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-  <button
-    class="carousel-control-prev"
-    type="button"
-    data-bs-target="#myCarousel"
-    data-bs-slide="prev"
-  >
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button
-    class="carousel-control-next"
-    type="button"
-    data-bs-target="#myCarousel"
-    data-bs-slide="next"
-  >
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
+</section>
