@@ -1,0 +1,45 @@
+<div id="modal-request" class="modal">
+    <div class="modal__overlay" data-modal-close></div>
+
+    <div class="modal__dialog" role="dialog" aria-modal="true">
+        <button class="modal__close" type="button" data-modal-close>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                <path d="M14 1.41L12.59 0L7 5.59L1.41 0L0 1.41L5.59 7L0 12.59L1.41 14L7 8.41L12.59 14L14 12.59L8.41 7L14 1.41Z" fill="#482683"/>
+            </svg>
+        </button>
+
+        <div class="modal__content">
+            <img src="https://globalkids.ua/middle/wp-content/themes/middle/images/logo.png" alt="">
+
+            <form class="trial-form" action="#" method="post" data-endpoint="form.php">
+                                    <p>Залиште свої дані, і наш менеджер зв'яжеться з вами для уточнення деталей</p>
+                
+                <div class="trial-form__grid">
+                    <label>
+                        <input type="text" name="name" placeholder="Ваше ім’я та прізвище" required />
+                    </label>
+                    <label>
+                        <input type="tel" name="phone" placeholder="+38 (0XX) XXX-XX-XX" required />
+                    </label>
+                    <label>
+                        <input type="email" name="email" placeholder="E-mail" required />
+                    </label>
+                    <label>
+                        <input type="text" name="grade" placeholder="Який клас цікавить?" required />
+                    </label>
+                    <input type="submit" value="Надіслати" />
+                </div>
+            </form>
+
+            <div class="trial-result">
+                                    <p class="trial-result__title">Дякуємо за довіру!</p>
+                
+                                    <p>Ваші дані успішно надіслано.<br />
+Незабаром ми зв'яжемося з вами, щоб відповісти на всі запитання<br />
+та познайомити вас із GlobalKids Middle.</p>
+                
+                <a href="#" data-modal-close>Повернутись на сайт</a>
+            </div>
+        </div>
+    </div>
+</div>

@@ -12,8 +12,10 @@
   --color-gray-border: #d9d9d9;
   --color-white: #fff;
   --color-text: #482683;
-  --shadow-card: 0 22px 60px rgba(72, 38, 131, 0.14);
+  --shadow-soft: 0 18px 40px #4826831a;
+  --shadow-card: 0 22px 60px #48268324;
   --radius-card: 28px;
+  --radius-pill: 999px;
 }
 
 /* ==========================================

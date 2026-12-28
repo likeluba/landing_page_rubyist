@@ -2,3 +2,4 @@
 import "image_slider"
 import "@hotwired/turbo-rails"
 import "controllers"
+import "reviews_slider"

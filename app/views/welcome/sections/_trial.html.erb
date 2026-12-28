@@ -1,0 +1,72 @@
+<section class="trial" id="form">
+  <div class="container">
+    <div class="section-lead">
+      <h2 class="section-lead__title">
+        Три пробні дні —<br />
+        безкоштовний тест-драйв школи
+      </h2>
+
+      <p>
+        Уроки, вчителі, куратор, ритм дня, харчування, атмосфера і навіть
+        гуртки. <span class="text-accent">Врахуйте думку дитини.</span>
+      </p>
+    </div>
+
+    <form class="trial-form" action="#" method="post" data-endpoint="form.php">
+      <div class="trial-form__grid">
+        <label>
+          <input
+            type="text"
+            name="name"
+            placeholder="Ваше ім’я та прізвище"
+            required=""
+          />
+        </label>
+        <label>
+          <input
+            type="tel"
+            name="phone"
+            placeholder="+38 (0XX) XXX-XX-XX"
+            required=""
+          />
+        </label>
+        <label>
+          <input type="email" name="email" placeholder="E-mail" required="" />
+        </label>
+        <label>
+          <input
+            type="text"
+            name="grade"
+            placeholder="Який клас цікавить?"
+            required=""
+          />
+        </label>
+        <input type="submit" value="Записатись на три пробні дні" />
+      </div>
+    </form>
+
+    <div class="trial-result">
+      <p class="trial-result__title">Дякуємо за довіру!</p>
+
+      <p>
+        Ваші дані успішно надіслано.<br />
+        Незабаром ми зв'яжемося з вами, щоб відповісти на всі запитання<br />
+        та познайомити вас із SmartKids School.
+      </p>
+    </div>
+
+    <div class="quote">
+      <div class="quote__logo">
+        <%= image_tag "logo_school_4_1.svg", alt: "Smart Kids School", class: "logo" %>
+      </div>
+
+      <div class="quote__text">
+        <p>
+          Не варто приймати рішення лише за відгуками чи відео. Дайте дитині
+          прожити <span class="text-accent">три повноцінні дні</span> в гімназії
+          SmartKids. Без оплати. Без зобов’язань.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,37 +1,33 @@
 <section class="hero">
   <div class="container-fluid px-0">
     <div class="row g-0 align-items-stretch">
-
       <div class="col-lg-6 hero-content">
-        <%= image_tag "shapes/hero_divider_9.svg",
-          class: "hero-divider",
-          alt: "" %>
+        <%= image_tag "shapes/hero_divider.svg", class: "hero-divider", alt: ""
+        %>
 
-        <h1 class="fw-bold">
-          Навчаємо сьогодні — надихаємо на майбутнє
-        </h1>
+        <h1 class="fw-bold">Навчаючись сьогодні надихаємось на майбутнє</h1>
 
         <p class="lead my-4">
-          Інноваційні підходи до навчання, комфортне середовище та індивідуальний підхід допомагають кожній дитині розкрити свій потенціал.
+          Інноваційні підходи до навчання, комфортне середовище та
+          індивідуальний підхід допомагають кожній дитині розкрити свій
+          потенціал.
         </p>
 
         <div class="d-flex gap-3">
-          <a href="#cta" class="btn btn-primary">
+          <a href="#form" class="btn btn-primary">
             Записатися на три пробні дні
           </a>
 
-          <a href="#school" class="btn btn-outline-primary">
+          <a href="#" class="btn btn-outline-primary" data-modal-open="modal-request">
             Персональна екскурсія
           </a>
         </div>
       </div>
 
       <div class="col-lg-6 hero-image-wrapper">
-        <%= image_tag "hero_photo.webp",
-          class: "hero-image",
-          alt: "Students at school" %>
+        <%= image_tag "hero_photo.webp", class: "hero-image", alt: "Students at
+        school" %>
       </div>
-
     </div>
 
     <!-- Хвиля на рівні всієї секції Hero -->
@@ -40,16 +36,20 @@
     </div>
 
     <!-- Рухомий рядок -->
+
     <div class="hero-marquee">
       <div class="hero-marquee-track">
+        <% 2.times do %>
         <div class="hero-marquee-group"><span class="filled">Smart</span></div>
         <div class="hero-marquee-group"><span class="outline">Kids</span></div>
         <div class="hero-marquee-group"><span class="filled">School</span></div>
         <div class="hero-marquee-group"><span class="outline">Smart</span></div>
         <div class="hero-marquee-group"><span class="filled">Kids</span></div>
-        <div class="hero-marquee-group"><span class="outline">School</span></div>
+        <div class="hero-marquee-group">
+          <span class="outline">School</span>
+        </div>
+        <% end %>
       </div>
     </div>
-
   </div>
 </section>
